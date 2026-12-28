@@ -48,9 +48,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         with:
-          # Add ONE of these two secrets in Settings → Secrets and variables → Actions.
+          # Uses your Claude subscription: add the CLAUDE_CODE_OAUTH_TOKEN secret (from `claude setup-token`).
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ github.token }}
           claude_args: |
             --max-turns 60
